@@ -1,0 +1,21 @@
+STUDENT GRADE MANAGEMENT SYSTEM
+
+STUDENT REPORT
+
+Name Roll Number Total Percentage Grade
+
+Rahul 101 440 88.00 B Priya 102 410 82.00 B Arjun 103 350 70.00 C
+
+CLASS TOPPER
+
+Name : Rahul Roll Number : 101 Total Marks : 440 Percentage : 88.0 Grade : B
+
+SEARCH RESULT
+
+Searching for Roll Number: 102
+
+Student Found!
+
+Name Roll Number Total Percentage Grade
+
+Priya 102 410 82.00 B
